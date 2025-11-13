@@ -13,10 +13,8 @@ const SideBar: React.FC = () => {
 
     const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
         e.preventDefault();
-
         const form = e.currentTarget;
         const formData = new FormData(form);
-
         const Name = formData.get("name") as string;
         const Email = formData.get("email") as string;
         const Message = formData.get("message") as string;
@@ -32,7 +30,9 @@ const SideBar: React.FC = () => {
             }, 2000)
             setSideBar(false)
         }
+         
     }
+    
     return (
         <div className={`xs-sidebar-group info-group info-sidebar ${isSideBar ? 'isActive' : ''}`}>
             <div className="xs-overlay xs-bg-black"></div>

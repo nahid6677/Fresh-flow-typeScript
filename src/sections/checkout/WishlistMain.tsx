@@ -110,10 +110,10 @@ const WishlistMain: React.FC = () => {
                         <h3>Share with friends:</h3>
                     </div>
                     <div className="product-details__social-link">
-                        <a href="#"><span className="fab fa-twitter"></span></a>
-                        <a href="#"><span className="fab fa-facebook"></span></a>
-                        <a href="#"><span className="fab fa-pinterest-p"></span></a>
-                        <a href="#"><span className="fab fa-instagram"></span></a>
+                        <Link to="#"><span className="fab fa-twitter"></span></Link>
+                        <Link to="#"><span className="fab fa-facebook"></span></Link>
+                        <Link to="#"><span className="fab fa-pinterest-p"></span></Link>
+                        <Link to="#"><span className="fab fa-instagram"></span></Link>
                     </div>
                 </div>
             </div>

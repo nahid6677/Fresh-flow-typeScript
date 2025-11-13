@@ -1,6 +1,6 @@
 import React, { useContext, useEffect, useState } from 'react';
 import FreshFlowContext from '../context/FreshFlowContext';
-import { NavLink } from "react-router-dom";
+import { Link, NavLink } from "react-router-dom";
 import logo_1 from "../../assets/images/resources/logo-1.png";
 import image2 from '../../assets/images/home-showcase/home-showcase-1-1.jpg'
 import image3 from '../../assets/images/home-showcase/home-showcase-1-2.jpg'
@@ -128,7 +128,7 @@ const StrickyNavHomeOne: React.FC = () => {
                                         </NavLink>
                                     </li>
                                     <li className="dropdown">
-                                        <a href="#">Pages</a>
+                                        <Link to="#">Pages</Link>
                                         <ul className="shadow-box">
                                             <li><NavLink to={"/team"}>Team</NavLink></li>
                                             <li><NavLink to={"/team-details"}>Team Details</NavLink> </li>

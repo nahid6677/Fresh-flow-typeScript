@@ -107,7 +107,7 @@ const CheckoutMain: React.FC = () => {
                     <div className="col-xl-8">
                         <div className="billing_details">
                             <div className="billing_title">
-                                <p>Returning Customer? <a href="#">Click here to Login</a></p>
+                                <p>Returning Customer? <Link to="#">Click here to Login</Link></p>
                                 <h2>Billing details</h2>
                             </div>
                             <form onSubmit={handleShopping} className="billing_details_form">
@@ -345,7 +345,7 @@ const CheckoutMain: React.FC = () => {
                                 <p className="text1">
                                     your personal data will be used to process your order your support
                                     experience throughout this website and for other purposes described in our{' '}
-                                    <a href="#">privacy policy</a>
+                                    <Link to="#">privacy policy</Link>
                                 </p>
                                 <div className="form-check d-flex gap-2 mt-4">
                                     <input
@@ -357,7 +357,7 @@ const CheckoutMain: React.FC = () => {
                                     />
                                     <label className="form-check-label" htmlFor="defaultCheck2">
                                         I have read and agree to the website <br />
-                                        <a href="#">terms and conditions</a>
+                                        <Link to="#">terms and conditions</Link>
                                     </label>
                                 </div>
 

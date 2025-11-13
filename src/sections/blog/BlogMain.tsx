@@ -65,13 +65,13 @@ const BlogMain: React.FC = () => {
                     <div className="blog-list__pagination">
                         <ul className="pg-pagination list-unstyled">
                             <li className="prev">
-                                <a href="#" aria-label="prev"><i className="fas fa-arrow-left"></i></a>
+                                <Link to="#" aria-label="prev"><i className="fas fa-arrow-left"></i></Link>
                             </li>
-                            <li className="count active"><a href="#">01</a></li>
-                            <li className="count"><a href="#">02</a></li>
-                            <li className="count"><a href="#">03</a></li>
+                            <li className="count active"><Link to="#">01</Link></li>
+                            <li className="count"><Link to="#">02</Link></li>
+                            <li className="count"><Link to="#">03</Link></li>
                             <li className="next">
-                                <a href="#" aria-label="Next"><i className="fas fa-arrow-right"></i></a>
+                                <Link to="#" aria-label="Next"><i className="fas fa-arrow-right"></i></Link>
                             </li>
                         </ul>
                     </div>

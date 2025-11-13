@@ -113,9 +113,9 @@ const ContactOne: React.FC = () => {
                     timer: 1500
                 });
             } catch (error) {
-                console.error("Form submission error:", error);
-                alert("Failed to send message. Please try again.");
-                
+                // console.error("Form submission error:", error);
+                alert(error);
+
             } finally {
                 setIsSubmitting(false);
             }

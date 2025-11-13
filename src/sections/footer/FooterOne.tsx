@@ -24,15 +24,13 @@ const FooterOne: React.FC = () => {
 
         const Email = formData.get("footerEmail") as string;
         if (Email) {
-            setTimeout(() => {
-                Swal.fire({
-                    position: "top-end",
-                    icon: "success",
-                    title: "Subscribed",
-                    showConfirmButton: false,
-                    timer: 1000
-                });
-            }, 1000)
+            Swal.fire({
+                position: "top-end",
+                icon: "success",
+                title: "Subscribed",
+                showConfirmButton: false,
+                timer: 1000
+            });
         } else {
             Swal.fire({
                 title: "Oops...",

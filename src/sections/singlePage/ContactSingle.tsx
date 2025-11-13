@@ -89,14 +89,9 @@ const ContactSingle: React.FC = () => {
             e.preventDefault();
             setIsSubmitting(true);
 
-            try {
-                // Your API call or form submission logic here
-                // console.log("Form submitted:", formData);
-
-                // Simulate API call
-                await new Promise((resolve) => setTimeout(resolve, 1000));
-
-                // Reset form after successful submission
+            try { 
+                await new Promise((resolve) => setTimeout(resolve, 1000)); 
+                
                 setFormData({
                     name: "",
                     email: "",

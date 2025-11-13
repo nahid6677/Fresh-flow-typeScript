@@ -99,7 +99,7 @@ const plans: Plan[] = [
 type Package = 'weekly' | 'monthly' | 'yearly'
 
 const PricingOne: React.FC = () => {
-    const [pricingPlans, setPricingPlans] = useState<Plan[]>(plans)
+    const [pricingPlans, setPricingPlans] = useState<Plan[]>(plans.filter(i => i?.id !== 3))
     const [isAct, setIsAct] = useState<Package>('weekly')
     const handleWeekly = (): void => {
         setPricingPlans(plans.filter(i => i?.id !== 4))

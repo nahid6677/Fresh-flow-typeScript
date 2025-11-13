@@ -14,7 +14,7 @@ interface NewsletterProps {
 }
 
 const NewsLaterSingle: React.FC<NewsletterProps> = ({ img1 = newsimg3, img2 = newsimg4, img3 = newsimg5 }) => {
-    
+
     const handleSubmit = (e: React.FormEvent<HTMLFormElement>): void => {
         e.preventDefault()
         const form = e.currentTarget;
@@ -22,15 +22,13 @@ const NewsLaterSingle: React.FC<NewsletterProps> = ({ img1 = newsimg3, img2 = ne
 
         const Email = formData.get("email") as string;
         if (Email) {
-            setTimeout(() => {
-                Swal.fire({
-                    position: "top-end",
-                    icon: "success",
-                    title: "Subscribed",
-                    showConfirmButton: false,
-                    timer: 1000
-                });
-            }, 1000)
+            Swal.fire({
+                position: "top-end",
+                icon: "success",
+                title: "Subscribed",
+                showConfirmButton: false,
+                timer: 1000
+            });
         } else {
             Swal.fire({
                 title: "Oops...",

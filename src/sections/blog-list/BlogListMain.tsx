@@ -147,9 +147,9 @@ const BlogListMain: React.FC = () => {
                         </ul>
                         <div className="blog-list__tag">
                             {item.tags.map((tag, index) => (
-                                <a key={index} href="#">
+                                <Link key={index} to="#">
                                     {tag}
-                                </a>
+                                </Link>
                             ))}
                         </div>
                     </div>
@@ -195,18 +195,18 @@ const BlogListMain: React.FC = () => {
                                         if (item.type === 'prev') {
                                             return (
                                                 <li key={index} className="prev">
-                                                    <a href="#" aria-label={item.ariaLabel}>
+                                                    <Link to="#" aria-label={item.ariaLabel}>
                                                         <i className="fas fa-arrow-left"></i>
-                                                    </a>
+                                                    </Link>
                                                 </li>
                                             );
                                         }
                                         if (item.type === 'next') {
                                             return (
                                                 <li key={index} className="next">
-                                                    <a href="#" aria-label={item.ariaLabel}>
+                                                    <Link to="#" aria-label={item.ariaLabel}>
                                                         <i className="fas fa-arrow-right"></i>
-                                                    </a>
+                                                    </Link>
                                                 </li>
                                             );
                                         }
@@ -215,7 +215,7 @@ const BlogListMain: React.FC = () => {
                                                 key={index}
                                                 className={`count ${item.isActive ? 'active' : ''}`}
                                             >
-                                                <a href="#">{item.label}</a>
+                                                <Link to="#">{item.label}</Link>
                                             </li>
                                         );
                                     })}

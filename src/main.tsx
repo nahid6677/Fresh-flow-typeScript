@@ -4,7 +4,6 @@ import "swiper/css";
 import "swiper/css/navigation";
 import './assets/css/style.css'
 import 'swiper/css/pagination';
-// import 'swiper/css/effect-fade';
 import { RouterProvider } from 'react-router'
 import FreshFlowRouter from './components/router/FreshFlowRouter'
 import ContextProvider from './components/context/ContextProvider'

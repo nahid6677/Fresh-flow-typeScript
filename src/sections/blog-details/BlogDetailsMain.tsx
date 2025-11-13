@@ -10,6 +10,7 @@ import blogDetailsPrevImg from '../../assets/images/blog/blog-details-prev-img.j
 import blogDetailsNextImg from '../../assets/images/blog/blog-details-next-img.jpg';
 import BlogDetailsRight from './BlogDetailsRight';
 import { comments, type Comment } from '../../pages/blog/Blogs';
+import { Link } from 'react-router';
 
 // Define interfaces
 interface CommentFormData {
@@ -100,7 +101,7 @@ const BlogDetailsMain: React.FC = () => {
                                 <span className="date-box"> {comment.date}</span>
                             </h3>
                             <div className="comment-one__btn">
-                                <a href="#">{isReply ? 'Reply' : 'Reply'}</a>
+                                <Link to="#">{isReply ? 'Reply' : 'Reply'}</Link>
                             </div>
                         </div>
                     </div>
@@ -277,7 +278,7 @@ const BlogDetailsMain: React.FC = () => {
                                         <div className="blog-details__tag-list">
                                             {tags.map((tag, index) => (
                                                 <React.Fragment key={index}>
-                                                    <a href={tag.link}>{tag.name}</a>
+                                                    <Link to={tag.link}>{tag.name}</Link>
                                                     {index < tags.length - 1 && <span>//</span>}
                                                 </React.Fragment>
                                             ))}
@@ -287,9 +288,9 @@ const BlogDetailsMain: React.FC = () => {
                                         <p>Share:</p>
                                         <div className="blog-details__social-list">
                                             {socialLinks.map((social, index) => (
-                                                <a key={index} href={social.link} aria-label={social.name}>
+                                                <Link key={index} to={social.link} aria-label={social.name}>
                                                     <span className={social.icon}></span>
-                                                </a>
+                                                </Link>
                                             ))}
                                         </div>
                                     </div>
@@ -301,13 +302,13 @@ const BlogDetailsMain: React.FC = () => {
                                             <img src={blogDetailsPrevImg} alt="Previous Project" />
                                         </div>
                                         <div className="content">
-                                            <p><a href="#">PREV PROJECT</a></p>
+                                            <p><Link to="#">PREV PROJECT</Link></p>
                                             <h5>Sparkle & Shine Services</h5>
                                         </div>
                                     </div>
                                     <div className="blog-details__next">
                                         <div className="content">
-                                            <p><a href="#">NEXT PROJECT</a></p>
+                                            <p><Link to="#">NEXT PROJECT</Link></p>
                                             <h5>Retail store cleaning</h5>
                                         </div>
                                         <div className="blog-details__next-img">

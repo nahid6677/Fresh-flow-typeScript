@@ -74,7 +74,7 @@ const ProjectCarouselMain: React.FC = () => {
                             pagination={{
                                 clickable: true,
                             }}
-                            spaceBetween={2}
+                            spaceBetween={10}
                             slidesPerView={3}
                             loop={true}
                             autoplay={{

@@ -102,7 +102,7 @@ const LogIn: React.FC = () => {
                                         </label>
                                     </div>
                                     <div className="forget">
-                                        <a href="#">Forget password?</a>
+                                        <Link to="#">Forget password?</Link>
                                     </div>
                                 </div>
 

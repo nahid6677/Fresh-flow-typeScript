@@ -152,7 +152,7 @@ const ProjectsMain: React.FC<ProjectsMainProps> = ({ projects = fixProject }) =>
                   </a>
                 </li>
                 <li className="count active">
-                  <a href="#">01</a>
+                  <Link to="#">01</Link>
                 </li>
                 <li className="count">
                   <a href="#">02</a>
